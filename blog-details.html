@@ -9,6 +9,56 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
 	<link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <style>
+        @media (max-width: 480px) {
+            .navbar > .container-fluid {
+                display: flex !important;
+                flex-direction: row !important;
+                flex-wrap: nowrap !important;
+                justify-content: space-between !important;
+                align-items: center !important;
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+            .navbar-brand {
+                font-size: 1.15rem !important;
+                display: inline-flex !important;
+                align-items: center !important;
+                margin-right: 4px !important;
+                max-width: calc(100% - 50px) !important;
+                white-space: nowrap !important;
+                overflow: hidden !important;
+            }
+            .navbar-brand span {
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
+                white-space: nowrap !important;
+                font-size: 1.15rem !important;
+            }
+            .navbar-brand i {
+                font-size: 1.15rem !important;
+                margin-right: 4px !important;
+            }
+            .navbar .order-lg-3 {
+                display: flex !important;
+                align-items: center !important;
+                flex-shrink: 0 !important;
+                margin-left: auto !important;
+            }
+            .navbar-toggler {
+                padding: 4px !important;
+                margin: 0 !important;
+                width: 38px !important;
+                height: 38px !important;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+            }
+            .navbar-toggler i {
+                font-size: 1.65rem !important;
+            }
+        }
+    </style>
 </head>
 <body>
 
