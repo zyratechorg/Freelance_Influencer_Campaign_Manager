@@ -75,6 +75,11 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--text-dark);
 }
 
+.bg-dark h1, .bg-dark h2, .bg-dark h3, .bg-dark h4, .bg-dark h5, .bg-dark h6,
+.bg-secondary h1, .bg-secondary h2, .bg-secondary h3, .bg-secondary h4, .bg-secondary h5, .bg-secondary h6 {
+    color: var(--white);
+}
+
 .text-white {
     color: var(--white) !important;
 }
@@ -84,6 +89,27 @@ h1, h2, h3, h4, h5, h6 {
 .hero-section p {
     color: var(--white) !important;
 }
+
+/* Mobile Hero Section Responsiveness */
+@media (max-width: 576px) {
+    .hero-section {
+        padding-top: 3.5rem !important;
+        padding-bottom: 3.5rem !important;
+        min-height: auto !important;
+    }
+    .hero-section h1.display-4,
+    .hero-section h1 {
+        font-size: 1.85rem !important; /* Elegant size to prevent word overflow on 360px views */
+        line-height: 1.35 !important;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+    .hero-section p.lead {
+        font-size: 0.95rem !important;
+        margin-bottom: 0 !important;
+    }
+}
+
 
 .text-muted {
     color: var(--text-light) !important;
@@ -877,4 +903,48 @@ footer a:hover {
 
 .integration-card:hover span {
     color: var(--primary-color);
+}
+
+/* Dashboard Direct Messages Responsiveness & Overlap Fix */
+@media (max-width: 1200px) {
+    .message-list h6 {
+        font-size: 0.85rem !important;
+    }
+    .message-list small {
+        font-size: 0.7rem !important;
+    }
+    .message-list p {
+        font-size: 0.75rem !important;
+    }
+    .message-list img {
+        width: 35px !important;
+        height: 35px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    #messages .col-md-4 {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        border-right: none !important;
+    }
+    #messages .col-md-8 {
+        height: 400px !important;
+    }
+}
+
+/* Premium Pricing Badge Fix */
+.popular-badge {
+    background-color: #ffffff !important;
+    color: var(--primary-color) !important;
+    font-weight: 850;
+    letter-spacing: 0.5px;
+    font-size: 0.72rem;
+    padding: 6px 14px;
+    border-radius: 50px;
+    display: inline-block;
+    width: auto !important;
+    max-width: 95%;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    text-transform: uppercase;
 }
