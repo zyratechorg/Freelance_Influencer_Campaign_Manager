@@ -212,38 +212,62 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--primary-color) !important;
 }
 
-/* Mobile Navbar Single Line Fix for 300px views */
-@media (max-width: 360px) {
-    .navbar .container-fluid {
-        padding-left: 12px !important;
-        padding-right: 12px !important;
+/* Bulletproof Navbar Single Line Fix for Extremely Small Screens */
+@media (max-width: 480px) {
+    .navbar > .container-fluid {
         display: flex !important;
-        flex-wrap: nowrap !important; /* Force items to sit on a single line */
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
         justify-content: space-between !important;
         align-items: center !important;
+        padding-left: 10px !important;
+        padding-right: 10px !important;
     }
     
     .navbar-brand {
-        font-size: 1.15rem !important; /* Adjust font size to fit neatly on 300px screens */
-        margin-right: 0 !important;
-        flex-shrink: 1 !important;
+        font-size: 1.15rem !important; /* Scale down text size on small screens */
+        display: inline-flex !important;
+        align-items: center !important;
+        margin-right: 4px !important;
+        max-width: calc(100% - 50px) !important; /* Reserve space for the hamburger */
+        white-space: nowrap !important;
+        overflow: hidden !important;
+    }
+    
+    .navbar-brand span {
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        white-space: nowrap !important;
+        font-size: 1.15rem !important;
     }
     
     .navbar-brand i {
-        margin-right: 4px !important;
         font-size: 1.15rem !important;
+        margin-right: 4px !important;
+    }
+    
+    .navbar .order-lg-3 {
+        display: flex !important;
+        align-items: center !important;
+        flex-shrink: 0 !important;
+        margin-left: auto !important;
     }
     
     .navbar-toggler {
         padding: 4px !important;
-        margin-left: 4px !important;
-        flex-shrink: 0 !important;
+        margin: 0 !important;
+        width: 38px !important;
+        height: 38px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
     }
     
     .navbar-toggler i {
-        font-size: 1.75rem !important; /* Premium scaled hamburger icon */
+        font-size: 1.65rem !important;
     }
 }
+
 
 
 .nav-link {
