@@ -212,6 +212,40 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--primary-color) !important;
 }
 
+/* Mobile Navbar Single Line Fix for 300px views */
+@media (max-width: 360px) {
+    .navbar .container-fluid {
+        padding-left: 12px !important;
+        padding-right: 12px !important;
+        display: flex !important;
+        flex-wrap: nowrap !important; /* Force items to sit on a single line */
+        justify-content: space-between !important;
+        align-items: center !important;
+    }
+    
+    .navbar-brand {
+        font-size: 1.15rem !important; /* Adjust font size to fit neatly on 300px screens */
+        margin-right: 0 !important;
+        flex-shrink: 1 !important;
+    }
+    
+    .navbar-brand i {
+        margin-right: 4px !important;
+        font-size: 1.15rem !important;
+    }
+    
+    .navbar-toggler {
+        padding: 4px !important;
+        margin-left: 4px !important;
+        flex-shrink: 0 !important;
+    }
+    
+    .navbar-toggler i {
+        font-size: 1.75rem !important; /* Premium scaled hamburger icon */
+    }
+}
+
+
 .nav-link {
     font-weight: 500;
     color: var(--text-dark) !important;
